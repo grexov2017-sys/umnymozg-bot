@@ -9,6 +9,12 @@ const GREETING = 'Здравствуйте, я бот умного мозга. �
 
 // ==================== ИНИЦИАЛИЗАЦИЯ БОТА ====================
 const bot = new TelegramBot(BOT_TOKEN, { polling: true });
+   // Автоматически удаляем старый webhook (иначе polling не запустится)
+   bot.deleteWebHook().then(() => console.log('✅ Webhook удалён, polling запущен'));
+
+   // Защита от падений: логируем ошибки вместо аварийного завершения
+   bot.on('error', (err) => console.error('Bot error:', err));
+   bot.on('polling_error', (err) => console.error('Polling error:', err));
 
 // Хранилище состояний пользователей
 const userStates = {};
