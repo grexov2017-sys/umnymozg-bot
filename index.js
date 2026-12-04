@@ -5,7 +5,7 @@ const http = require('http');
 // ==================== НАСТРОЙКИ ====================
 const BOT_TOKEN = '9157474340:AAHIV42PA7nVLMvu-iXTkGAHi3mWCwZ0jmM';
 const OWNER_CHAT = 1250013071;
-const OZON_PHONE = '+79137962374 Игорь В';
+const OZON_PHONE = '+79137962374';
 const GREETING = 'Здравствуйте, я бот умного мозга. Чем могу помочь?';
 
 // ========== ГЛОБАЛЬНАЯ ЗАЩИТА ОТ ПАДЕНИЙ ==========
@@ -124,7 +124,7 @@ function paidKeyboard() {
 function sendSupportInfo(chatId, amount) {
   const info = '💝 <b>Поддержать проект</b>\n\n' +
     'Сумма: <b>' + amount + ' ₽</b>\n\n' +
-    'Переведите через СБП на Ozon Банк:\n<code>' + OZON_PHONE + '</code>\n\n' +
+    'Переведите через СБП на Ozon Банк имя получателя Игорь В.:\n<code>' + OZON_PHONE + '</code>\n\n' +
     'Как перевести:\n' +
     '1. Откройте приложение банка.\n' +
     '2. Перевод по номеру телефона.\n' +
