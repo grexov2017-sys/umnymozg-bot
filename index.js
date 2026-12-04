@@ -5,7 +5,7 @@ const http = require('http');
 // ==================== НАСТРОЙКИ ====================
 const BOT_TOKEN = '9157474340:AAHIV42PA7nVLMvu-iXTkGAHi3mWCwZ0jmM';
 const OWNER_CHAT = 1250013071;
-const OZON_PHONE = '+79137962374';
+const OZON_PHONE = '+79137962374 Игорь В';
 const GREETING = 'Здравствуйте, я бот умного мозга. Чем могу помочь?';
 
 // ========== ГЛОБАЛЬНАЯ ЗАЩИТА ОТ ПАДЕНИЙ ==========
